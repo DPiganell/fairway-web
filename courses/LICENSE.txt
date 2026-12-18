@@ -11,3 +11,9 @@ Verified source file SHA-256: fd789c2131688e841dab106ac257b7fae77eef876b0ce8c00d
 The derived catalog is distributed under ODbL 1.0. All course package JSON and the index are freely downloadable with no additional restrictions.
 Course facts and geometries are approximate and may change. Verify pars, ratings, and distances with the course.
 Aerial imagery is not included in this catalog. The app may optionally request public imagery for selected public course bounds directly from New York State ITS.
+Supplemental course geometry from the public OpenStreetMap map API, © OpenStreetMap contributors (ODbL 1.0). https://www.openstreetmap.org/copyright
+Additional verified public hole par facts from:
+https://www.golfify.io/courses/pine-hills-country-club-manorville
+https://www.golfify.io/courses/eisenhower-park-golf-club-blue
+https://www.villageofbabylonny.gov/e-donald-conroy-golf-course
+https://www.golfify.io/courses/capital-hills-at-albany
