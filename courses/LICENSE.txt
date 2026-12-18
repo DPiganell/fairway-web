@@ -1,0 +1,13 @@
+Fairway public course catalog — Open Database Licence (ODbL) 1.0
+https://opendatacommons.org/licenses/odbl/1-0/
+Golf course data from Number & Line (https://numberandline.com/open), © OpenStreetMap contributors, available under the Open Database Licence. Some US course names and hole numbers from OpenGolfAPI (ODbL).
+© OpenStreetMap contributors (ODbL 1.0) via OpenGolfAPI
+https://www.openstreetmap.org/copyright
+https://www.opengolfapi.org/attribution/
+OpenGolfAPI lists identity and city facts from Foursquare Open Source Places / Overture Maps (Apache-2.0): https://www.apache.org/licenses/LICENSE-2.0
+https://numberandline.com/open
+Source release: 2026-12-14T00:16:33+00:00
+Verified source file SHA-256: fd789c2131688e841dab106ac257b7fae77eef876b0ce8c00d0e2818063200a0
+The derived catalog is distributed under ODbL 1.0. All course package JSON and the index are freely downloadable with no additional restrictions.
+Course facts and geometries are approximate and may change. Verify pars, ratings, and distances with the course.
+Aerial imagery is not included in this catalog. The app may optionally request public imagery for selected public course bounds directly from New York State ITS.
