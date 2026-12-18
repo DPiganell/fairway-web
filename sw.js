@@ -1,5 +1,5 @@
 // The build inserts a content version for this installation.
-const version='ed6b97d2005ddc39'
+const version='82eb52544c27474c'
 const prefix='fairway-'+self.registration.scope+'-'
 const cacheName=prefix+version
 const resources=['./','./manifest.webmanifest','./icon-192.png','./icon-512.png']
@@ -36,5 +36,27 @@ self.addEventListener('fetch',event=>{
     }
     const cached=await cache.match(url.href)
     return cached||fetch(event.request)
+  })())
+})
+
+// A payloadless push discloses no dates, courses or group details on the lock
+// screen. Show it immediately, even when opening the app would require a fetch.
+const teeTag='fairway-tee-times'
+self.addEventListener('push',event=>{
+  event.waitUntil(self.registration.showNotification('New tee time match',{
+    body:'Open Fairway to check the latest availability for your saved search.',
+    tag:teeTag,icon:new URL('./icon-192.png',scope).href
+  }))
+})
+self.addEventListener('notificationclick',event=>{
+  if(event.notification.tag!==teeTag)return
+  event.notification.close()
+  event.waitUntil((async()=>{
+    const url=new URL('./#tee-times',scope).href
+    const windows=await self.clients.matchAll({type:'window'})
+    const open=windows.find(client=>client.url===url)
+    // Never navigate an in-progress scorecard or a group invitation away.
+    if(open)return open.focus()
+    return self.clients.openWindow(url)
   })())
 })
