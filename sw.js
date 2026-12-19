@@ -1,5 +1,5 @@
 // The build inserts a content version for this installation.
-const version='eeaac21340017154'
+const version='514519904eb3b229'
 const prefix='fairway-'+self.registration.scope+'-'
 const cacheName=prefix+version
 const resources=['./','./manifest.webmanifest','./icon-192.png','./icon-512.png']
@@ -18,6 +18,7 @@ self.addEventListener('fetch',event=>{
   if(event.request.method!=='GET')return
   const url=new URL(event.request.url)
   if(url.href===scope+'index.html'||url.origin+url.pathname===scope)url.href=scope
+  if(url.href===scope+'icon-192.png?v=210')url.search=''
   if(!allowed.has(url.href))return
   event.respondWith((async()=>{
     const cache=await caches.open(cacheName)
