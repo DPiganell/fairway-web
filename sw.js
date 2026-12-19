@@ -1,5 +1,5 @@
 // The build inserts a content version for this installation.
-const version='3681195e89d41840'
+const version='eeaac21340017154'
 const prefix='fairway-'+self.registration.scope+'-'
 const cacheName=prefix+version
 const resources=['./','./manifest.webmanifest','./icon-192.png','./icon-512.png']

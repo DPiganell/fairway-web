@@ -17,3 +17,48 @@ https://www.golfify.io/courses/pine-hills-country-club-manorville
 https://www.golfify.io/courses/eisenhower-park-golf-club-blue
 https://www.villageofbabylonny.gov/e-donald-conroy-golf-course
 https://www.golfify.io/courses/capital-hills-at-albany
+
+Long Island tee review 2026-12-18
+Tee and scorecard data © OpenStreetMap contributors (ODbL 1.0) via OpenGolfAPI, with individually reviewed course facts.
+https://www.opengolfapi.org/attribution/
+Approximate course coordinates support nearby searches. Use the current scorecard to confirm your tee and rating category. A nine needs its own printed rating.
+public-nl-crab-meadow — https://crabmeadow.com/scorecard/
+public-nl-brentwood-4 — https://api.opengolfapi.org/api/v1/courses/1d662aec-d80c-49e6-b2d2-101016becada · https://brentwoodccgolf.com/scorecard/
+public-nl-holbrook-2 — https://www.golfcore.org/courses/holbrook-country-club/ · https://mygolfindex.com/course/details/holbrook-country-club-ny
+public-nl-bethpage-state-park-courses-black — https://metgolfwriters.org/product/2026-bethpage-black/ · https://ncrdb.usga.org/courseTeeInfo?CourseID=14914
+public-nl-bethpage-state-park-courses-red — https://www.sibelhommes.com/en/courses/bethpage-red/ · https://ncrdb.usga.org/courseTeeInfo?CourseID=14916
+public-nl-bethpage-state-park-courses-blue — https://api.opengolfapi.org/api/v1/courses/943ca4a8-a597-42d3-a640-38f4bffddda8 · https://mygolfindex.com/course/details/blue-at-bethpage-state-park-golf-course-ny
+public-nl-bethpage-state-park-courses-green — https://vpar.com/courses/bethpage-state-park · https://mygolfindex.com/course/details/green-at-bethpage-state-park-golf-course-ny
+public-nl-bethpage-state-park-courses-yellow — https://vpar.com/courses/bethpage-state-park · https://mygolfindex.com/course/details/yellow-at-bethpage-state-park-golf-course-ny
+public-og-li-sunken-blue-green — https://vpar.com/courses/sunken-meadow-state-park-golf-course · https://golfhandicapcalculator.co/courses/sunken-meadow-state-park-blue-green/
+public-og-li-sunken-green-red — https://vpar.com/courses/sunken-meadow-state-park-golf-course · https://www.allgolfholes.com/courses/new-york/green-red-at-sunken-meadow-state-park-golf-course
+public-og-li-sunken-red-blue — https://vpar.com/courses/sunken-meadow-state-park-golf-course · https://golfhandicapcalculator.co/courses/sunken-meadow-state-park-red-blue/
+public-og-li-middle-4d2ce1 — https://www.middleislandcc.com/scorecard/
+public-og-li-middle-52b7d9 — https://www.middleislandcc.com/scorecard/
+public-og-li-middle-7fc0a9 — https://mygolfindex.com/course/details/spruce-dogwood-at-middle-island-country-club-ny · https://ncrdb.usga.org/courseTeeInfo?CourseID=17808
+public-nl-smithtown-landing — https://linksmith.golf/course/23404 · https://mygolfindex.com/course/details/smithtown-landing-golf-course-ny
+public-nl-stonebridge-10 — https://mygolfindex.com/course/details/stonebridge-golf-country-club-ny · https://ncrdb.usga.org/courseTeeInfo?CourseID=6903
+public-nl-wind-watch — https://api.opengolfapi.org/api/v1/courses/77d3d8bb-08ef-4f46-9687-eaa670545430 · https://mygolfindex.com/course/details/wind-watch-golf-country-club-ny
+public-nl-unnamed-566 — https://www.fairwayfunds.io/courses/4c789aea-5d6a-4b8a-8754-037a58d6ef17 · https://ncrdb.usga.org/courseTeeInfo?CourseID=13748
+public-nl-unnamed-woods — https://apjgt.com/tournaments/long-island-junior-open-2027-04-24 · https://mygolfindex.com/course/details/cherry-creek-the-woods-course-ny
+public-nl-swan-lake-3 — https://swanlakegolf.com/course-details/ · https://ncrdb.usga.org/courseTeeInfo?CourseID=6803
+public-og-li-spy-ring — https://www.golfcore.org/courses/spy-ring-golf-club/
+public-nl-port-jefferson — https://greenchipgolf.com/golf/ny/port-jefferson/port-jefferson-country-club · https://bitbybitgolf.com/courses/ny/port-jefferson-country-club
+public-nl-osm-pine-hills — https://api.opengolfapi.org/api/v1/courses/21df911c-ba16-4d46-b576-07a8d03b9607 · https://pinehillsccgolf.com/
+public-nl-willow-creek-5 — https://api.opengolfapi.org/api/v1/courses/c2e48dbb-173e-45cf-9ae6-084e5e6eb95d · https://mygolfindex.com/course/details/willow-creek-golf-country-club-ny
+public-og-li-bergen-point — https://santapoguecreekgc.com/course-information/ · https://santapoguecreekgc.com/wp-content/uploads/2026/06/Final-Scorecard.-Front.Back_.pdf
+public-og-li-indian-island — https://api.opengolfapi.org/api/v1/courses/e8023353-a3f6-492b-a14b-ca4491b9aafa · https://www.suffolkcountyny.gov/Departments/Parks/Golf/Indian-Island-Golf-Course
+public-nl-timber-point — https://www.golfify.io/courses/timber-point-golf-club-red-blue
+public-nl-osm-timber-point-blue — https://www.golfify.io/courses/timber-point-golf-club-blue-white
+public-og-li-timber-white — https://www.golfify.io/courses/timber-point-golf-club-white-red
+public-og-li-timber-red-blue — https://api.opengolfapi.org/api/v1/courses/9f1e9ab9-f8b8-4994-a7f2-ad9d30dcbe65 · https://www.golfify.io/courses/timber-point-golf-club-red-blue
+public-og-li-timber-blue-white — https://api.opengolfapi.org/api/v1/courses/f7a20266-ab45-4687-bec4-07aafa5749a1 · https://www.golfify.io/courses/timber-point-golf-club-blue-white
+public-og-li-timber-white-red — https://api.opengolfapi.org/api/v1/courses/2660d815-1800-44bb-9166-691ad306ae17 · https://www.golfify.io/courses/timber-point-golf-club-white-red
+public-nl-west-sayville — https://api.opengolfapi.org/api/v1/courses/2976328d-ff49-4d39-9670-593e64c107b0 · https://mygolfindex.com/course/details/west-sayville-golf-course-ny
+public-nl-osm-spring-lake-thunderbird — https://api.opengolfapi.org/api/v1/courses/11463841-6367-48b1-9e88-9b90d16ff90f · https://www.springlakegolfclub.com/images/pictures/Scorecard_T_Bird_2026_Resized.jpg
+public-nl-osm-spring-lake-sandpiper — https://www.springlakegolfclub.com/images/pictures/Scorecard_Piper_2026_Resize.jpg
+public-nl-cherry-valley-3 — https://api.opengolfapi.org/api/v1/courses/be87c244-d18d-4544-aa07-7ffd79503a1f · https://www.golfify.io/courses/cherry-valley-club
+public-nl-fresh-meadow-2 — https://api.opengolfapi.org/api/v1/courses/5a7982a9-34dc-468f-abf0-4a26ab5e2648 · https://www.golfify.io/courses/fresh-meadow-country-club
+public-nl-glen-head — https://api.opengolfapi.org/api/v1/courses/384e682e-911a-4858-80ea-d9e1aaf4b86b · https://www.golfify.io/courses/glen-head-country-club
+public-nl-laurel-links — https://api.opengolfapi.org/api/v1/courses/86b85002-0bdf-4a61-a9f1-b47d9efcdae6 · https://www.golfify.io/courses/laurel-links-country-club
+public-nl-long-island-national — https://api.opengolfapi.org/api/v1/courses/2385b3e7-fa0a-40c0-9261-ce31cc3d2fb0 · https://www.golfify.io/courses/long-island-national-golf-club
