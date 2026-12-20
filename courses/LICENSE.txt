@@ -23,6 +23,13 @@ https://elevation.its.ny.gov/arcgis/rest/services/DEM_2024_Long_Island/ImageServ
 https://www.fisheries.noaa.gov/inport/item/80346/full-list
 Generalized relative heights for approach planning only. Conditions may have changed.
 
+Estimated ground elevation from Mapzen Terrain Tiles via AWS, USGS 3DEP and other contributors.
+United States 3DEP and global GMTED2010 and SRTM data courtesy of the U.S. Geological Survey.
+Global ETOPO1 terrain data from NOAA. Canadian data under the Open Government Licence – Canada.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Cropped and rounded to decimeters. Regional estimates for shot planning only.
+
 Long Island tee review 2026-12-18
 Tee and scorecard data © OpenStreetMap contributors (ODbL 1.0) via OpenGolfAPI, with individually reviewed course facts.
 https://www.opengolfapi.org/attribution/
