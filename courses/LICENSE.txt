@@ -18,6 +18,11 @@ https://www.golfify.io/courses/eisenhower-park-golf-club-blue
 https://www.villageofbabylonny.gov/e-donald-conroy-golf-course
 https://www.golfify.io/courses/capital-hills-at-albany
 
+Estimated green relief from NYS ITS Geospatial Services / USGS, 2024 Long Island lidar (1 m DEM, CC0).
+https://elevation.its.ny.gov/arcgis/rest/services/DEM_2024_Long_Island/ImageServer
+https://www.fisheries.noaa.gov/inport/item/80346/full-list
+Generalized relative heights for approach planning only. Conditions may have changed.
+
 Long Island tee review 2026-12-18
 Tee and scorecard data © OpenStreetMap contributors (ODbL 1.0) via OpenGolfAPI, with individually reviewed course facts.
 https://www.opengolfapi.org/attribution/
